@@ -12,7 +12,7 @@ import portraitImage from "@/images/portrait.jpg";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "I'm Anton Ždanov. I live in Tallinn. I'm a software developer, and I'm passionate about building products that make people's lives better. These days I do open source work with Seafoam Labs and CachyOS.",
+    "I'm Anton Ždanov. I live in Tallinn. I'm a software developer, and I'm passionate about building products that make people's lives better. These days I do open source work with Seafoam Labs.",
 };
 
 export default function About() {
@@ -88,15 +88,6 @@ export default function About() {
                   rel="noopener noreferrer"
                 >
                   Seafoam Labs
-                </a>{" "}
-                and{" "}
-                <a
-                  className="underline"
-                  href="https://cachyos.org/about/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  CachyOS
                 </a>
                 , where I help maintain tools for the Arch Linux ecosystem such
                 as{" "}
@@ -108,7 +99,7 @@ export default function About() {
                 >
                   Shelly
                 </a>
-                , a pacman alternative, and{" "}
+                , a package manager, and{" "}
                 <a
                   className="underline"
                   href="https://github.com/Seafoam-Labs/Atoll"
@@ -117,7 +108,16 @@ export default function About() {
                 >
                   Atoll
                 </a>
-                , an AUR metadata API.
+                , an AUR metadata API. I also work on{" "}
+                <a
+                  className="underline"
+                  href="https://github.com/Seafoam-Labs/devario-os"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Devario
+                </a>
+                , an independent Linux operating system.
               </p>
               <p>
                 I'm always eager to learn new skills and broaden my knowledge.
