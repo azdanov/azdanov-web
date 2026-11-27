@@ -75,9 +75,9 @@ export default function About() {
             <div className="mt-6 space-y-6">
               <p>
                 I'm a software developer with many years of experience in
-                creating web applications. <br /> I have worked with various
-                technologies across the front end, back end, database, and
-                infrastructure layers.
+                creating web applications, and lately also systems and desktop
+                software. <br /> I have worked with various technologies across
+                the front end, back end, database, and infrastructure layers.
               </p>
               <p>
                 Right now I'm doing open source work with{" "}
@@ -99,7 +99,7 @@ export default function About() {
                 >
                   Shelly
                 </a>
-                , a package manager, and{" "}
+                , a package manager built with Zig and GTK4,{" "}
                 <a
                   className="underline"
                   href="https://github.com/Seafoam-Labs/Atoll"
@@ -108,7 +108,17 @@ export default function About() {
                 >
                   Atoll
                 </a>
-                , an AUR metadata API. I also work on{" "}
+                , a self-hosted AUR mirror, and{" "}
+                <a
+                  className="underline"
+                  href="https://github.com/Seafoam-Labs/remora"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Remora
+                </a>
+                , a build-and-publish service for package repositories. I also
+                work on{" "}
                 <a
                   className="underline"
                   href="https://github.com/Seafoam-Labs/devario-os"
@@ -155,8 +165,8 @@ export default function About() {
                         Frameworks &<br /> Libraries
                       </td>
                       <td className="py-2 pl-3">
-                        React.js, Astro.js, Tailwind CSS, Spring Boot, JDBC,
-                        Hibernate, .NET Core, Entity Framework
+                        React.js, Next.js, Astro.js, Tailwind CSS, Spring Boot,
+                        JDBC, Hibernate, ASP.NET Core, EF Core, Blazor, GTK4
                       </td>
                     </tr>
                     <tr className="divide-x divide-zinc-100 dark:divide-zinc-700/40">
@@ -164,8 +174,8 @@ export default function About() {
                         Data &<br /> Integration
                       </td>
                       <td className="py-2 pl-3">
-                        MySQL, PostgreSQL, Hashicorp Vault, Keycloak, RabbitMQ,
-                        REST, gRPC, OpenAPI, SOAP
+                        MySQL, PostgreSQL, MongoDB, Hashicorp Vault, Keycloak,
+                        RabbitMQ, REST, gRPC, D-Bus, OpenAPI, SOAP
                       </td>
                     </tr>
                     <tr className="divide-x divide-zinc-100 dark:divide-zinc-700/40">
@@ -173,8 +183,9 @@ export default function About() {
                         DevOps &<br /> Infrastructure
                       </td>
                       <td className="pt-2 pl-3">
-                        Kubernetes, Docker, Terraform, Helm, Grafana,
-                        Prometheus, GitLab/GitHub Actions, Jenkins, Git
+                        AWS (Cognito, S3, CloudFront), Kubernetes, Docker,
+                        Terraform, Helm, Grafana, Prometheus, GitLab/GitHub
+                        Actions, Jenkins, Git
                       </td>
                     </tr>
                   </tbody>
